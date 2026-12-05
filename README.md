@@ -97,3 +97,17 @@ python -m compileall -q main.py api services llm cache config tests
 GitHub Actions выполняет те же проверки на Python 3.12 при PR и push в main. Секреты в CI не требуются: тесты используют локальный имитатор. Проверяются валидный запрос, кеш, TTL, ключ кеша, валидация, сеть, таймаут, 5xx, 4xx без ретраев, битый JSON, пустой ответ, отсутствие ключа, внутренняя ошибка, профили и безопасное логирование.
 
 Результаты фактических проверок будут зафиксированы в [TESTING.md](TESTING.md) после локального запуска и CI. Демонстрационные материалы добавляются после реального тестирования.
+
+
+## Verification results
+
+- GitHub Actions CI: SUCCESS.
+- Local automated tests: 15/15 PASS.
+- Manual DEV tests: 5/5 PASS.
+- PROD API and logging protection: PASS.
+- Network failure and fallback: PASS.
+- Observed cache speedup: 100.55x.
+- Detailed test results: [TESTING.md](TESTING.md).
+- Demonstration screenshots: [screenshots](screenshots/).
+- [Successful CI run](https://github.com/stwan/llm-end-to-end/actions/runs/47539505146).
+- [Pull Request #1](https://github.com/stwan/llm-end-to-end/pull/1).

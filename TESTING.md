@@ -10,10 +10,10 @@
 - [x] Real network connection failure: HTTP 503, three attempts, fallback not cached.
 - [x] Восстановление сети: HTTP 200.
 - [x] Профили dev/prod и переопределение настроек.
-- [ ] Секреты отсутствуют в Git.
-- [ ] CI в Pull Request: Success.
-- [ ] PR с описанием архитектуры и чек-листом.
-- [ ] Скриншоты или видео фактического запуска и сценариев.
+- [x] Секреты отсутствуют в Git.
+- [x] CI в Pull Request: Success.
+- [x] PR с описанием архитектуры и чек-листом.
+- [x] Скриншоты или видео фактического запуска и сценариев.
 
 ## Actual test results
 
@@ -76,7 +76,19 @@ LLM provider: YandexGPT, model yandexgpt/latest.
 
 ### Publication
 
-GitHub Actions and Pull Request verification are pending.
+GitHub Actions CI: SUCCESS.
+
+- Workflow run: 47539505146.
+- CI duration: 16 seconds.
+- Dependency installation: PASS.
+- Dependency consistency check: PASS.
+- Ruff: PASS.
+- Automated tests: PASS.
+- Python compilation: PASS.
+- Pull Request #1: created and verified.
+- [Successful CI run](https://github.com/stwan/llm-end-to-end/actions/runs/47539505146).
+- [Pull Request #1](https://github.com/stwan/llm-end-to-end/pull/1).
+
 
 Raw logs, local credentials and virtual environments
 are not intended for publication.
