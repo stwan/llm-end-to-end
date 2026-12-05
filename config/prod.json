@@ -1,0 +1,17 @@
+{
+  "system_prompt": "Ты — полезный ассистент. Кратко суммаризируй пользовательский текст на русском языке в 1–3 предложениях, сохраняя основные факты. Не добавляй выдуманные сведения. Верни только текст резюме.",
+  "temperature": 0.3,
+  "max_tokens": 300,
+  "max_message_length": 1000,
+  "cache_ttl_seconds": 600,
+  "timeout_seconds": 10,
+  "max_attempts": 3,
+  "backoff_seconds": 1,
+  "api_url": "https://ai.api.cloud.yandex.net/v1/chat/completions",
+  "model_name": "yandexgpt/latest",
+  "host": "127.0.0.1",
+  "port": 8004,
+  "log_file": "logs/prod.log",
+  "log_level": "INFO",
+  "log_content": false
+}
